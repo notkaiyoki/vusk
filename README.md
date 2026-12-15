@@ -2,7 +2,7 @@
 
 An **early-stage, unfinished code editor written in Rust**, built with [`egui`](https://github.com/emilk/egui) / [`eframe`](https://github.com/emilk/egui/tree/master/crates/eframe).
 
-> **Status: work in progress.** This is a hobby project and is **not** a complete editor, **not** a port of VS Code, and **not** affiliated with Microsoft or Visual Studio Code. It is a from-scratch Rust editor that borrows some UI ideas (file explorer, tabs, status bar) from VS Code.
+> **Status: work in progress.** This is a hobby project and is **not** a complete editor
 
 ---
 
