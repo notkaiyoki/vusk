@@ -1,0 +1,34 @@
+[package]
+name = "vusk"
+version = "0.1.0"
+edition = "2021"
+description = "An early-stage, unfinished code editor written in Rust"
+license = "MIT"
+repository = "https://github.com/notkaiyoki/vusk"
+build = "build.rs"
+
+[build-dependencies]
+winres = "0.1"
+
+[[bin]]
+name = "vusk"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.27"
+egui = "0.27"
+syntect = "5.2"
+rfd = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libloading = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.dev]
+opt-level = 1
